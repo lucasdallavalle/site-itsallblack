@@ -31,7 +31,8 @@ export default function ItsAllBlackHero() {
               <div className="surface-card w-full min-w-0 rounded-[24px] p-5 overflow-hidden">
                 <p className="section-kicker text-black/46">Manifesto</p>
                 <p className="mt-3 w-full min-w-0 break-words text-[1rem] leading-[1.7] text-black/78">
-                  {brand.tagline} A escola entra como linguagem visual e sistema real de evolução.
+                  {brand.tagline} A escola entra como linguagem visual e sistema
+                  real de evolução.
                 </p>
               </div>
             </Reveal>
@@ -40,7 +41,8 @@ export default function ItsAllBlackHero() {
               <div className="ink-card w-full min-w-0 rounded-[24px] p-5 overflow-hidden">
                 <p className="section-kicker text-white/50">18+</p>
                 <p className="mt-3 w-full min-w-0 break-words text-[1rem] leading-[1.7] text-white/82">
-                  Aulas para adultos, conteúdos sem infantilização e atmosfera que parece studio, não franquia.
+                  Aulas para adultos, conteúdos sem infantilização e atmosfera
+                  que parece studio, não franquia.
                 </p>
               </div>
             </Reveal>
@@ -48,8 +50,12 @@ export default function ItsAllBlackHero() {
             <Reveal delay={0.24}>
               <div className="marquee-mask w-full overflow-hidden rounded-full border border-white/10 bg-white/4 px-4 py-3">
                 <div className="marquee-run flex w-[200%] items-center gap-8 whitespace-nowrap text-[0.66rem] uppercase tracking-[0.26em] text-white/52">
-                  <span>black / white / adult / reason / style / language /</span>
-                  <span>black / white / adult / reason / style / language /</span>
+                  <span>
+                    black / white / adult / reason / style / language /
+                  </span>
+                  <span>
+                    black / white / adult / reason / style / language /
+                  </span>
                 </div>
               </div>
             </Reveal>
@@ -92,7 +98,8 @@ export default function ItsAllBlackHero() {
                 <div className="surface-card rounded-[24px] p-5">
                   <p className="section-kicker text-black/46">Manifesto</p>
                   <p className="mt-3 text-[1rem] leading-[1.7] text-black/78">
-                    {brand.tagline} A escola entra como linguagem visual e sistema real de evolução.
+                    {brand.tagline} A escola entra como linguagem visual e
+                    sistema real de evolução.
                   </p>
                 </div>
               </Reveal>
@@ -101,7 +108,8 @@ export default function ItsAllBlackHero() {
                 <div className="ink-card rounded-[24px] p-5">
                   <p className="section-kicker text-white/50">18+</p>
                   <p className="mt-3 text-[1rem] leading-[1.7] text-white/82">
-                    Aulas para adultos, conteúdos sem infantilização e atmosfera que parece studio, não franquia.
+                    Aulas para adultos, conteúdos sem infantilização e atmosfera
+                    que parece studio, não franquia.
                   </p>
                 </div>
               </Reveal>
